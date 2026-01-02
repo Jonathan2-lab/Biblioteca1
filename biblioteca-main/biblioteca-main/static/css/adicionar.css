@@ -1,0 +1,54 @@
+.form-adicionar {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-adicionar label {
+  display: block;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.form-adicionar input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-adicionar button {
+  margin-top: 30px;
+  padding: 14px 30px;
+  font-size: 18px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-adicionar button:hover {
+  background-color: #219a52;
+}
+
+.voltar {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.voltar a {
+  color: #3498db;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.voltar a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,40 @@
+.form-cadastro {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-cadastro label {
+  display: block;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.form-cadastro input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-cadastro button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-cadastro button:hover {
+  background-color: #219a52;
+}
